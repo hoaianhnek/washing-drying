@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+.pulse-soft {
+    animation: pulse-op 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+@keyframes pulse-op {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.85; }
+}
+.glass-panel {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(20px);
+}
+.content-wrapper {
+    min-height: calc(100vh - 64px);
+    overflow: auto;
+}
